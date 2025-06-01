@@ -28,3 +28,10 @@ You can add new projects to this list by opening a pull request. See below for c
 
 ## 📁 Categories
 
+├── web-development.md
+├── machine-learning.md
+├── devtools.md
+├── documentation.md
+├── mobile-apps.md
+├── game-dev.md
+├── miscellaneous.md
