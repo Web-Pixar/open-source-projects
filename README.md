@@ -27,3 +27,7 @@ You can add new projects to this list by opening a pull request. See below for c
 ---
 
 ## 📁 Categories
+
+### Web testing and accessibility
+
+- [Prism](https://github.com/ThamaraiselvanS2005/prism) (JavaScript) — Check translated text for clipped labels and missing variables. [Choose a first contribution](https://thamaraiselvans2005.github.io/prism/start.html#help) in testing, language review or accessibility.
